@@ -2,6 +2,9 @@
 
 Massacre mission stacks for Federation / Empire rank grinding, across any number of systems at once.
 
+> **Fair warning:** this is totally vibe-coded. It has been tested only on the last four ranks of one
+> Federation grind, so expect rough edges, especially for Empire and for ranks beyond those.
+
 ## What you see
 
 The display follows where you are. Every view starts with your rank and progress and the mission slots used, then roughly how
@@ -100,7 +103,8 @@ from arrival, and one line per system for what to do next, nearest first.
 
 ## Install
 
-Copy the `MassacreGrind` folder into `%LOCALAPPDATA%\EDMarketConnector\plugins` and restart EDMC.
+Download `MassacreGrind.zip` from the latest release (or take the `MassacreGrind` folder from this repo), copy the
+`MassacreGrind` folder into `%LOCALAPPDATA%\EDMarketConnector\plugins` and restart EDMC.
 
 The older EDMC-Massacres plugin draws its own overlay. Turn that off in its settings tab, or rename its
 folder to `EDMC-Massacres.disabled`, so the two don't overlap.
@@ -117,3 +121,7 @@ folder to `EDMC-Massacres.disabled`, so the two don't overlap.
 
     python -B tests/replay.py    # unit checks, then accuracy and current state from your journals
     python -B tests/smoke.py     # loads the plugin with EDMC stubbed out
+
+## License
+
+MIT, see `LICENSE`.

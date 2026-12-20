@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+sites_cache.json
+places_cache.json
